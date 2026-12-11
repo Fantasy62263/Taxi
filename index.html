@@ -1321,7 +1321,7 @@
         alert("Bấm OK để mở Zalo và nhắn thông tin chuyến đi cho tài xế nhé!");
       }
 
-      window.open(`https://zalo.me/${PHONE_NUMBER}`, "_blank");
+      window.location.href = `https://zalo.me/${PHONE_NUMBER}`;
     });
 
     // Dữ liệu Đánh giá khách hàng
