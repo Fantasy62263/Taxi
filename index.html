@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taxi Điện Tân Phú Đồng Nai | Taxi 4 Chỗ Đón Tận Nơi 24/24</title>
+  <meta name="description" content="Taxi điện Tân Phú Đồng Nai phục vụ 24/24: đặt xe 4 chỗ gia đình, xem giá tham khảo theo tuyến. Đón tận nơi, báo giá trước khi đi." />
+
+  <!-- Local Business Schema for Google Search -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TaxiService",
+    "name": "Taxi Điện Tân Phú Đồng Nai 24/24",
+    "description": "Dịch vụ taxi điện và taxi gia đình 4 chỗ tại Tân Phú, Đồng Nai. Đón tận nơi 24/24, đi sân bay, bệnh viện, tham quan du lịch.",
+    "areaServed": "Tân Phú, Đồng Nai, Việt Nam",
+    "telephone": "+84908814067"
+  }
+  </script>
+
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #115e59;
+      --primary-light: #f0fdfa;
+      --primary-border: #99f6e4;
+      --call-green: #16a34a;
+      --call-green-hover: #15803d;
+      --zalo-blue: #0068ff;
+      --zalo-blue-hover: #0054cc;
+      --amber: #f59e0b;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --radius: 16px;
+      --shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.55;
+    }
+
+    body {
+      padding-bottom: 78px;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Header */
+    header {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 60;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 12px;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo-placeholder {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--primary-light);
+      border: 1.5px dashed var(--primary);
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.72rem;
+      text-align: center;
+      line-height: 1.1;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .logo-placeholder img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .logo-text strong {
+      display: block;
+      font-size: 1rem;
+      line-height: 1.2;
+      color: var(--text);
+    }
+
+    .logo-text span {
+      font-size: 0.78rem;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    nav.desktop-nav {
+      display: none;
+      gap: 20px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    nav.desktop-nav a:hover {
+      color: var(--primary);
+    }
+
+    @media (min-width: 860px) {
+      nav.desktop-nav {
+        display: flex;
+      }
+    }
+
+    .btn-phone-top {
+      background: var(--call-green);
+      color: #fff;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      box-shadow: 0 2px 10px rgba(22, 163, 74, 0.25);
+    }
+
+    .btn-phone-top:hover {
+      background: var(--call-green-hover);
+    }
+
+    /* Hero + Quick Booking Grid */
+    .hero-section {
+      padding: 28px 0 40px;
+      background: linear-gradient(180deg, #ecfdf5 0%, var(--bg) 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+    }
+
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff;
+      border: 1px solid var(--primary-border);
+      color: var(--primary-dark);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+
+    .pulse-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.2);
+    }
+
+    .hero-left h1 {
+      font-size: 1.85rem;
+      line-height: 1.25;
+      font-weight: 800;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    @media (min-width: 768px) {
+      .hero-left h1 {
+        font-size: 2.3rem;
+      }
+    }
+
+    .hero-desc {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 20px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      cursor: pointer;
+      border: none;
+      transition: all 0.15s ease;
+    }
+
+    .btn-primary-call {
+      background: var(--call-green);
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(22, 163, 74, 0.25);
+    }
+
+    .btn-primary-call:hover {
+      background: var(--call-green-hover);
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .mini-pill {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--primary-dark);
+    }
+
+    /* Car Photo Box */
+    .car-showcase-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .car-photo-slot {
+      background: linear-gradient(135deg, #e2e8f0 0%, #f1f5f9 100%);
+      min-height: 210px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .car-photo-slot img {
+      width: 100%;
+      max-height: 280px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .car-caption {
+      padding: 12px 16px;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Booking Calculator Card */
+    .booking-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 84px;
+    }
+
+    .booking-card h2 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .booking-card .sub {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .field {
+      margin-bottom: 12px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: var(--text);
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      background: #fff;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: 2px solid var(--primary);
+      border-color: transparent;
+    }
+
+    .price-result-box {
+      background: var(--primary-light);
+      border: 1px solid var(--primary-border);
+      border-radius: 12px;
+      padding: 14px;
+      margin: 14px 0;
+    }
+
+    .price-result-label {
+      font-size: 0.82rem;
+      color: var(--primary-dark);
+      font-weight: 600;
+    }
+
+    .price-result-value {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin: 2px 0;
+    }
+
+    .price-result-note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .btn-zalo-full {
+      width: 100%;
+      background: var(--zalo-blue);
+      color: #fff;
+      font-size: 1rem;
+      padding: 14px;
+      box-shadow: 0 4px 14px rgba(0, 104, 255, 0.25);
+    }
+
+    .btn-zalo-full:hover {
+      background: var(--zalo-blue-hover);
+    }
+
+    /* Section Headings */
+    section.block {
+      padding: 44px 0;
+    }
+
+    .sec-head {
+      margin-bottom: 24px;
+    }
+
+    .sec-head h2 {
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .sec-head p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Interactive Fare Cards Grid */
+    .routes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+      gap: 12px;
+    }
+
+    .route-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .route-card:hover {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      transform: translateY(-1px);
+    }
+
+    .route-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .route-dist {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .route-price {
+      font-weight: 800;
+      color: var(--primary-dark);
+      font-size: 0.98rem;
+      white-space: nowrap;
+    }
+
+    .footnote {
+      margin-top: 12px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    /* Local Sightseeing Cards */
+    .places-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .place-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+    }
+
+    .place-tag {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      background: var(--primary-light);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .place-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 6px;
+    }
+
+    .place-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .place-link {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--primary);
+      cursor: pointer;
+    }
+
+    .place-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Intro Stats Strip */
+    .intro-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .stats-4 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin: 18px 0;
+    }
+
+    @media (min-width: 720px) {
+      .stats-4 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .stat-item {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .stat-item strong {
+      display: block;
+      font-size: 1.05rem;
+      color: var(--primary-dark);
+    }
+
+    .stat-item span {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+
+    /* 6 Numbered Reasons (01 - 06) */
+    .reasons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .reason-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .reason-num {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--primary);
+      background: var(--primary-light);
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .reason-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+
+    .reason-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Customer Reviews */
+    .review-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .review-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .stars {
+      color: #f59e0b;
+      letter-spacing: 2px;
+      font-size: 1.1rem;
+    }
+
+    .review-counter {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .review-quote {
+      font-size: 1.05rem;
+      margin-bottom: 16px;
+      color: var(--text);
+    }
+
+    .reviewer {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .review-nav {
+      display: flex;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    /* FAQ Section */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 820px) {
+      .faq-grid {
+        grid-template-columns: 1fr 1.1fr;
+      }
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .faq-q {
+      text-align: left;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.93rem;
+      cursor: pointer;
+      font-family: inherit;
+      color: var(--text);
+    }
+
+    .faq-q.active {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      color: var(--primary-dark);
+    }
+
+    .faq-answer-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+    }
+
+    .faq-answer-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      color: var(--primary-dark);
+    }
+
+    .faq-answer-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 36px 0;
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: #fff;
+    }
+
+    /* Floating Bottom Bar & Mini Assistant */
+    .floating-bar {
+      position: fixed;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 10px;
+      z-index: 90;
+      width: calc(100% - 24px);
+      max-width: 440px;
+    }
+
+    .float-btn {
+      flex: 1;
+      padding: 13px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.22);
+    }
+
+    .float-call {
+      background: var(--call-green);
+      color: #fff;
+    }
+
+    .float-ai {
+      background: #0f172a;
+      color: #fff;
+    }
+
+    /* Mini Helper Drawer */
+    .assistant-box {
+      position: fixed;
+      bottom: 74px;
+      right: 16px;
+      width: calc(100% - 32px);
+      max-width: 360px;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+      z-index: 95;
+      display: none;
+      overflow: hidden;
+    }
+
+    .assistant-box.open {
+      display: block;
+    }
+
+    .assistant-head {
+      background: var(--primary);
+      color: #fff;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .assistant-body {
+      padding: 14px;
+      max-height: 300px;
+      overflow-y: auto;
+      font-size: 0.9rem;
+    }
+
+    .chat-msg {
+      background: #f1f5f9;
+      padding: 10px 12px;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+
+    .quick-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+    }
+
+    .chip {
+      background: var(--primary-light);
+      border: 1px solid var(--primary-border);
+      color: var(--primary-dark);
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-inner">
+      <a href="#" class="logo-wrap">
+        <!-- LOGO PLACEHOLDER: Khi có ảnh logo, lưu file tên logo.png cùng thư mục và mở thẻ <img> bên dưới -->
+        <div class="logo-placeholder" title="Vị trí đặt logo">
+          <!-- <img src="logo.png" alt="Logo Taxi Điện Tân Phú"> -->
+          LOGO
+        </div>
+        <div class="logo-text">
+          <strong>Taxi Điện Tân Phú</strong>
+          <span>Phục vụ 24/24 • Đồng Nai</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav">
+        <a href="#dat-xe">Đặt xe</a>
+        <a href="#bang-gia">Bảng giá</a>
+        <a href="#tham-quan">Tham quan</a>
+        <a href="#danh-gia">Đánh giá</a>
+        <a href="#hoi-dap">Hỏi đáp</a>
+      </nav>
+
+      <a href="tel:0908814067" class="btn-phone-top">☎ 0908.814.067</a>
+    </div>
+  </header>
+
+  <!-- Hero + Quick Booking Form -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <!-- Left Column -->
+      <div class="hero-left">
+        <div class="live-badge">
+          <span class="pulse-dot"></span>
+          <span>Đang nhận chuyến • Đón tận nơi tại Tân Phú</span>
+        </div>
+
+        <h1>Taxi điện Tân Phú – Taxi 4 chỗ Đồng Nai đón tận nơi 24/24</h1>
+        <p class="hero-desc">
+          Taxi điện Tân Phú phục vụ 24/24: đặt xe 4 chỗ gia đình, đi sân bay Tân Sơn Nhất, bệnh viện, đi tỉnh hoặc hợp đồng tham quan. Báo giá rõ ràng trước khi đón.
+        </p>
+
+        <div class="hero-actions">
+          <a href="tel:0908814067" class="btn btn-primary-call">☎ Gọi 0908.814.067</a>
+          <a href="#tham-quan" class="btn btn-outline">Xem điểm tham quan</a>
+        </div>
+
+        <div class="pill-row">
+          <span class="mini-pill">⚡ Xe điện êm ái, không mùi</span>
+          <span class="mini-pill">🧭 Tài xế quen đường</span>
+          <span class="mini-pill">🌙 Có xe cả đêm</span>
+        </div>
+
+        <!-- Car Photo Slot -->
+        <div class="car-showcase-box">
+          <div class="car-photo-slot">
+            <!-- KHI CÓ ẢNH XE THẬT, XÓA 2 DÒNG CHỮ DƯỚI VÀ DÙNG THẺ IMG NÀY:
+            <img src="xe-taxi.jpg" alt="Taxi Điện Tân Phú Đồng Nai 4 chỗ">
+            -->
+            <strong>📷 Ảnh xe thực tế của bạn (sẽ cập nhật)</strong>
+            <span style="font-size: 0.84rem; margin-top: 4px;">Lưu ảnh xe của bạn tên <code>xe-taxi.jpg</code> cùng thư mục với file này để hiển thị tại đây.</span>
+          </div>
+          <div class="car-caption">
+            <span><strong>Xe 4 chỗ đời mới</strong> • Máy lạnh mát, cốp rộng</span>
+            <span style="color: var(--call-green); font-weight: 700;">● Sẵn sàng đón</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Interactive Quick Booking Card -->
+      <div class="booking-card" id="dat-xe">
+        <h2>Đặt xe nhanh</h2>
+        <p class="sub">Chọn tuyến để xem giá tham khảo và gửi Zalo đặt xe.</p>
+
+        <form id="bookingForm">
+          <div class="field">
+            <label for="pickup">Điểm đón</label>
+            <input type="text" id="pickup" value="Tân Phú, Đồng Nai" placeholder="Nhập xã/thị trấn đón..." required />
+          </div>
+
+          <div class="field">
+            <label for="destination">Điểm đến</label>
+            <select id="destination">
+              <option value="">-- Chọn điểm đến --</option>
+              <option value="noi-huyen">Di chuyển nội huyện Tân Phú (theo km)</option>
+              <option value="dinh-quan">Định Quán / La Ngà</option>
+              <option value="madagui">Madagui / Đạ Huoai</option>
+              <option value="bao-loc">TP. Bảo Lộc (Lâm Đồng)</option>
+              <option value="long-khanh">TP. Long Khánh / Dầu Giây</option>
+              <option value="bien-hoa">TP. Biên Hòa (Bệnh viện / KCN)</option>
+              <option value="san-bay">Sân bay Tân Sơn Nhất / TP.HCM</option>
+              <option value="vung-tau">TP. Vũng Tàu / Bà Rịa</option>
+              <option value="da-lat">TP. Đà Lạt</option>
+              <option value="khac">Khác / Tham quan theo yêu cầu</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="tripMode">Hình thức</label>
+            <select id="tripMode">
+              <option value="oneway">Một chiều</option>
+              <option value="roundtrip">Hai chiều (có chờ)</option>
+              <option value="tour">Tham quan theo giờ</option>
+            </select>
+          </div>
+
+          <div class="price-result-box">
+            <div class="price-result-label">Giá cước tham khảo (Xe 4 chỗ):</div>
+            <div class="price-result-value" id="estimatedPrice">Chọn điểm đến để xem giá</div>
+            <div class="price-result-note">
+              Giá có thể thay đổi nhẹ theo điểm đón/trả cụ thể và thời gian chờ. Xác nhận giá cuối cùng trước khi đón.
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-zalo-full">
+            💬 Liên hệ Zalo để đặt xe ngay
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Fare Table -->
+  <section class="block" id="bang-gia">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Bảng giá taxi tham khảo</h2>
+        <p>Một số tuyến phổ biến khởi hành từ Tân Phú, Đồng Nai. <strong>Bấm vào một tuyến</strong> để điền sẵn vào form đặt xe.</p>
+      </div>
+
+      <div class="routes-grid">
+        <div class="route-card" onclick="selectRoute('noi-huyen')">
+          <div>
+            <div class="route-name">Nội huyện Tân Phú</div>
+            <div class="route-dist">TT. Tân Phú, Phương Lâm, Phú Lộc...</div>
+          </div>
+          <div class="route-price">Từ 12.000đ/km</div>
+        </div>
+
+        <div class="route-card" onclick="selectRoute('dinh-quan')">
+          <div>
+            <div class="route-name">Tân Phú – Định Quán</div>
+            <div class="route-dist">~25 – 35 km</div>
+          </div>
+          <div class="route-price">300.000đ</div>
+        </div>
+
+        <div class="route-card" onclick="selectRoute('madagui')">
+          <div>
+            <div class="route-name">Tân Phú – Madagui / Đạ Huoai</div>
+            <div class="route-dist">~30 – 40 km</div>
+          </div>
+          <div class="route-price">350.000đ</div>
+        </div>
+
+        <div class="route-card" onclick="selectRoute('bao-loc')">
+          <div>
+            <div class="route-name">Tân Phú – TP. Bảo Lộc</div>
+            <div class="route-dist">~75 km</div>
+          </div>
+          <div class="route-price">750.000đ</div>
+        </div>
+
+        <div class="route-card" onclick="selectRoute('long-khanh')">
+          <div>
+            <div class="route-name">Tân Phú – TP. Long Khánh</div>
+            <div class="route-dist">~65 – 75 km</div>
+          </div>
+          <div class="route-price">700.000đ</div>
+        </div>
+
+        <div class="route-card" onclick="selectRoute('bien-hoa')">
+          <div>
+            <div class="route-name">Tân Phú – TP. Biên Hòa</div>
+            <div class="route-dist">~110 km</div>
+          </div>
+          <div class="route-price">1.100.000đ</div>
+        </div>
+
+        <div class="route-card" onclick="selectRoute('san-bay')">
+          <div>
+            <div class="route-name">Tân Phú – Sân bay TSN / Sài Gòn</div>
+            <div class="route-dist">~135 – 145 km</div>
+          </div>
+          <div class="route-price">1.300.000đ</div>
+        </div>
+
+        <div class="route-card" onclick="selectRoute('vung-tau')">
+          <div>
+            <div class="route-name">Tân Phú – TP. Vũng Tàu</div>
+            <div class="route-dist">~155 km</div>
+          </div>
+          <div class="route-price">1.500.000đ</div>
+        </div>
+      </div>
+
+      <p class="footnote">
+        * Giá tham khảo cho xe 4 chỗ 1 chiều, chưa bao gồm phí cầu đường/cao tốc (nếu có). Đi 2 chiều trong ngày được giảm sâu chiều về.
+      </p>
+    </div>
+  </section>
+
+  <!-- Local Sightseeing Section -->
+  <section class="block" id="tham-quan" style="background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Tham quan Tân Phú &amp; lân cận bằng xe riêng</h2>
+        <p>Chủ động thời gian và lịch trình, đưa đón tận nơi, tài xế chờ đón tiện lợi.</p>
+      </div>
+
+      <div class="places-grid">
+        <div class="place-card">
+          <div>
+            <span class="place-tag">Xã Nam Cát Tiên</span>
+            <h3>Vườn Quốc Gia Cát Tiên</h3>
+            <p>Khám phá rừng nguyên sinh, Bàu Sấu, cây tung cổ thụ và trải nghiệm thiên nhiên hoang dã cùng gia đình.</p>
+          </div>
+          <span class="place-link" onclick="bookPlace('Vườn Quốc Gia Nam Cát Tiên')">Đặt xe đi Cát Tiên →</span>
+        </div>
+
+        <div class="place-card">
+          <div>
+            <span class="place-tag">Xã Trà Cổ • Tân Phú</span>
+            <h3>Công Viên Suối Mơ</h3>
+            <p>Hồ nước suối tự nhiên trong vắt, tắm suối, chèo thuyền và vui chơi cuối tuần cách trung tâm Tân Phú chỉ 10 phút.</p>
+          </div>
+          <span class="place-link" onclick="bookPlace('Công viên Suối Mơ Trà Cổ')">Đặt xe đi Suối Mơ →</span>
+        </div>
+
+        <div class="place-card">
+          <div>
+            <span class="place-tag">Định Quán • Đồng Nai</span>
+            <h3>Thác Mai – Bàu Nước Sôi</h3>
+            <p>Cung đường rừng xanh mát, ngâm chân khoáng nóng tự nhiên và dã ngoại cắm trại trong ngày.</p>
+          </div>
+          <span class="place-link" onclick="bookPlace('Thác Mai - Bàu Nước Sôi')">Đặt xe đi Thác Mai →</span>
+        </div>
+
+        <div class="place-card">
+          <div>
+            <span class="place-tag">Đạ Huoai • Lâm Đồng</span>
+            <h3>Khu Du Lịch Rừng Madagui</h3>
+            <p>Chỉ mất khoảng 35 phút di chuyển theo Quốc lộ 20 từ Tân Phú, thích hợp cho nhóm bạn và gia đình.</p>
+          </div>
+          <span class="place-link" onclick="bookPlace('KDL Rừng Madagui')">Đặt xe đi Madagui →</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Introduction & 6 Numbered Reasons -->
+  <section class="block">
+    <div class="container">
+      <div class="intro-box" style="margin-bottom: 36px;">
+        <h2 style="font-size: 1.4rem; margin-bottom: 8px;">Dịch vụ taxi Tân Phú và taxi điện Tân Phú 24/24</h2>
+        <div class="stats-4">
+          <div class="stat-item">
+            <strong>24/24</strong>
+            <span>Nhận chuyến cả ngày lẫn đêm</span>
+          </div>
+          <div class="stat-item">
+            <strong>Xe 4 chỗ</strong>
+            <span>Xe gia đình đời mới, sạch sẽ</span>
+          </div>
+          <div class="stat-item">
+            <strong>Đón tận nơi</strong>
+            <span>Không cần ra điểm tập trung</span>
+          </div>
+          <div class="stat-item">
+            <strong>Báo giá trước</strong>
+            <span>Xác nhận rõ ràng trước khi đón</span>
+          </div>
+        </div>
+        <p style="color: var(--text-muted); font-size: 0.95rem;">
+          Taxi Điện Tân Phú là dịch vụ xe cá nhân phục vụ tại huyện Tân Phú, tỉnh Đồng Nai và các khu vực lân cận dọc Quốc lộ 20. Bạn chỉ cần gọi <strong>0908.814.067</strong> hoặc nhắn Zalo để được đón tận nhà tại Thị trấn Tân Phú, Phương Lâm, Phú Lộc, Phú Bình, Thanh Sơn, Tà Lài, Nam Cát Tiên...
+        </p>
+      </div>
+
+      <div class="sec-head">
+        <h2>Tại sao chọn chúng tôi?</h2>
+        <p>Di chuyển thoải mái, minh bạch và đúng giờ cùng Taxi Điện Tân Phú.</p>
+      </div>
+
+      <div class="reasons-grid">
+        <div class="reason-card">
+          <span class="reason-num">01</span>
+          <h3>Xe điện êm ái, không mùi</h3>
+          <p>Di chuyển êm, điều hòa mát sâu, hạn chế tối đa say xe cho người lớn tuổi và trẻ nhỏ.</p>
+        </div>
+        <div class="reason-card">
+          <span class="reason-num">02</span>
+          <h3>Tài xế quen đường</h3>
+          <p>Am hiểu từng tuyến đường liên xã tại Tân Phú, Định Quán và các bệnh viện lớn ở Biên Hòa, TP.HCM.</p>
+        </div>
+        <div class="reason-card">
+          <span class="reason-num">03</span>
+          <h3>Phục vụ 24/24</h3>
+          <p>Có xe cả đêm, nhận cuốc sáng sớm đi khám bệnh hoặc đón tiễn sân bay đêm khuya.</p>
+        </div>
+        <div class="reason-card">
+          <span class="reason-num">04</span>
+          <h3>Đón trả tận nhà</h3>
+          <p>Đón và trả đúng địa điểm bạn yêu cầu, hỗ trợ xách hành lý tận tình.</p>
+        </div>
+        <div class="reason-card">
+          <span class="reason-num">05</span>
+          <h3>Báo giá trọn gói rõ ràng</h3>
+          <p>Thống nhất giá cuối cùng qua điện thoại hoặc Zalo trước khi lăn bánh, không phát sinh chi phí.</p>
+        </div>
+        <div class="reason-card">
+          <span class="reason-num">06</span>
+          <h3>Xe gia đình chính chủ</h3>
+          <p>Xe giữ gìn sạch sẽ mỗi ngày, lái xe cẩn thận, lịch sự và đúng giờ hẹn.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Carousel -->
+  <section class="block" id="danh-gia" style="padding-top: 0;">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Đánh giá khách hàng</h2>
+        <p>Cảm nhận thực tế của khách hàng đã sử dụng dịch vụ tại Tân Phú.</p>
+      </div>
+
+      <div class="review-box">
+        <div class="review-top">
+          <div class="stars">★★★★★</div>
+          <div class="review-counter" id="reviewCounter">1 / 4</div>
+        </div>
+        <p class="review-quote" id="reviewText">
+          "Xe điện chạy rất êm và sạch sẽ, không bị mùi xăng nên mẹ mình đi khám bệnh ở Sài Gòn không bị say xe. Giá báo trước rõ ràng."
+        </p>
+        <div class="reviewer">
+          <div class="avatar" id="reviewAvatar">M</div>
+          <div>
+            <strong id="reviewName">Chị Minh Anh</strong>
+            <div style="font-size: 0.84rem; color: var(--text-muted);" id="reviewRoute">Tân Phú → Bệnh viện Chợ Rẫy</div>
+          </div>
+        </div>
+        <div class="review-nav">
+          <button type="button" class="btn btn-outline" style="padding: 8px 14px;" onclick="prevReview()">← Trước</button>
+          <button type="button" class="btn btn-outline" style="padding: 8px 14px;" onclick="nextReview()">Sau →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="block" id="hoi-dap" style="padding-top: 0;">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Câu hỏi thường gặp</h2>
+        <p>Giải đáp nhanh trước khi bạn đặt xe tại Tân Phú.</p>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-list">
+          <button type="button" class="faq-q active" onclick="showFaq(0, this)">Taxi điện Tân Phú gọi số nào?</button>
+          <button type="button" class="faq-q" onclick="showFaq(1, this)">Xe có chạy ban đêm hoặc sáng sớm không?</button>
+          <button type="button" class="faq-q" onclick="showFaq(2, this)">Giá taxi từ Tân Phú đi Sài Gòn, Biên Hòa bao nhiêu?</button>
+          <button type="button" class="faq-q" onclick="showFaq(3, this)">Đi 2 chiều (khứ hồi) có được giảm giá không?</button>
+          <button type="button" class="faq-q" onclick="showFaq(4, this)">Có nhận chở hàng hóa hoặc giấy tờ hỏa tốc không?</button>
+        </div>
+
+        <div class="faq-answer-card">
+          <h3 id="faqTitle">Taxi điện Tân Phú gọi số nào?</h3>
+          <p id="faqBody">
+            Bạn gọi trực tiếp 0908.814.067 hoặc nhắn Zalo cùng số này để đặt xe. Tài xế sẽ xác nhận điểm đón và báo giá trọn gói ngay lập tức.
+          </p>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <a href="tel:0908814067" class="btn btn-primary-call" style="padding: 10px 16px;">☎ Gọi 0908.814.067</a>
+            <a href="https://zalo.me/0908814067" target="_blank" rel="noopener" class="btn btn-outline" style="padding: 10px 16px;">💬 Nhắn Zalo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p><strong>TAXI ĐIỆN TÂN PHÚ ĐỒNG NAI</strong></p>
+      <p style="margin-top: 6px;">An toàn – Uy tín – Đón tận nơi 24/24</p>
+      <p style="margin-top: 6px;">Khu vực hoạt động: Thị trấn Tân Phú, Huyện Tân Phú, Tỉnh Đồng Nai</p>
+      <p style="margin-top: 6px;">Hotline / Zalo: <strong>0908.814.067</strong></p>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom Action Bar -->
+  <div class="floating-bar">
+    <a href="tel:0908814067" class="float-btn float-call">☎ Gọi taxi</a>
+    <button type="button" class="float-btn float-ai" onclick="toggleHelper()">✦ Hỏi giá nhanh</button>
+  </div>
+
+  <!-- Interactive Quick-Quote Helper Drawer -->
+  <div class="assistant-box" id="helperDrawer">
+    <div class="assistant-head">
+      <span>✦ Trợ lý báo giá Taxi Tân Phú</span>
+      <button type="button" onclick="toggleHelper()" style="background:none; border:none; color:#fff; font-size:1.2rem; cursor:pointer;">×</button>
+    </div>
+    <div class="assistant-body">
+      <div class="chat-msg" id="helperReply">
+        Xin chào! 👋 Bạn chọn nhanh tuyến bên dưới để xem giá tham khảo hoặc bấm gọi trực tiếp nhé:
+      </div>
+      <div class="quick-chips">
+        <span class="chip" onclick="askHelper('saigon')">Giá đi Sài Gòn / Sân bay</span>
+        <span class="chip" onclick="askHelper('bienhoa')">Giá đi Biên Hòa</span>
+        <span class="chip" onclick="askHelper('baoloc')">Giá đi Bảo Lộc</span>
+        <span class="chip" onclick="askHelper('2chieu')">Đi 2 chiều có chờ</span>
+      </div>
+      <div style="margin-top: 12px; display: flex; gap: 8px;">
+        <a href="https://zalo.me/0908814067" target="_blank" rel="noopener" class="btn btn-zalo-full" style="padding: 10px; font-size: 0.88rem;">💬 Chat Zalo ngay</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // SỐ ĐIỆN THOẠI & ZALO CỦA BẠN
+    const PHONE_NUMBER = "0908814067";
+
+    // Bảng giá tham khảo (VNĐ)
+    const ROUTE_DATA = {
+      "noi-huyen": { name: "Nội huyện Tân Phú", oneway: "Từ 12.000đ / km", roundtrip: "Tính theo km thực tế", tour: "Từ 150.000đ / giờ" },
+      "dinh-quan": { name: "Định Quán / La Ngà", oneway: "300.000đ", roundtrip: "450.000đ (chờ 2 tiếng)", tour: "500.000đ" },
+      "madagui":   { name: "Madagui / Đạ Huoai", oneway: "350.000đ", roundtrip: "550.000đ (chờ 3 tiếng)", tour: "600.000đ" },
+      "bao-loc":   { name: "TP. Bảo Lộc", oneway: "750.000đ", roundtrip: "1.100.000đ (trong ngày)", tour: "1.200.000đ" },
+      "long-khanh":{ name: "TP. Long Khánh / Dầu Giây", oneway: "700.000đ", roundtrip: "1.000.000đ (trong ngày)", tour: "1.100.000đ" },
+      "bien-hoa":  { name: "TP. Biên Hòa", oneway: "1.100.000đ", roundtrip: "1.550.000đ (đi khám bệnh)", tour: "1.650.000đ" },
+      "san-bay":   { name: "Sân bay TSN / TP.HCM", oneway: "1.300.000đ", roundtrip: "1.850.000đ (trong ngày)", tour: "1.950.000đ" },
+      "vung-tau":  { name: "TP. Vũng Tàu", oneway: "1.500.000đ", roundtrip: "2.100.000đ (trong ngày)", tour: "2.200.000đ" },
+      "da-lat":    { name: "TP. Đà Lạt", oneway: "1.750.000đ", roundtrip: "2.500.000đ", tour: "Liên hệ báo giá" },
+      "khac":      { name: "Tuyến khác / Theo yêu cầu", oneway: "Liên hệ báo giá nhanh", roundtrip: "Liên hệ báo giá nhanh", tour: "Liên hệ báo giá nhanh" }
+    };
+
+    const destSelect = document.getElementById("destination");
+    const modeSelect = document.getElementById("tripMode");
+    const priceDisplay = document.getElementById("estimatedPrice");
+
+    function updateFare() {
+      const destKey = destSelect.value;
+      const modeKey = modeSelect.value;
+
+      if (!destKey || !ROUTE_DATA[destKey]) {
+        priceDisplay.textContent = "Chọn điểm đến để xem giá";
+        return;
+      }
+
+      priceDisplay.textContent = ROUTE_DATA[destKey][modeKey];
+    }
+
+    destSelect.addEventListener("change", updateFare);
+    modeSelect.addEventListener("change", updateFare);
+
+    // Bấm vào thẻ tuyến đường -> tự động điền lên form & cuộn lên
+    function selectRoute(routeKey) {
+      destSelect.value = routeKey;
+      updateFare();
+      document.getElementById("dat-xe").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Bấm vào điểm tham quan -> điền vào điểm đón/đến
+    function bookPlace(placeName) {
+      destSelect.value = "khac";
+      modeSelect.value = "tour";
+      priceDisplay.textContent = "Báo giá trọn gói theo lịch trình";
+      document.getElementById("pickup").value = "Tân Phú → Tham quan " + placeName;
+      document.getElementById("dat-xe").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Xử lý nút gửi Zalo
+    document.getElementById("bookingForm").addEventListener("submit", async function (e) {
+      e.preventDefault();
+      const pickup = document.getElementById("pickup").value.trim();
+      const destText = destSelect.options[destSelect.selectedIndex].text;
+      const modeText = modeSelect.options[modeSelect.selectedIndex].text;
+      const estPrice = priceDisplay.textContent;
+
+      const msg =
+        `Chào Taxi Điện Tân Phú, mình muốn đặt xe:\n` +
+        `• Điểm đón: ${pickup}\n` +
+        `• Điểm đến: ${destText}\n` +
+        `• Hình thức: ${modeText}\n` +
+        `• Giá tham khảo trên web: ${estPrice}`;
+
+      try {
+        await navigator.clipboard.writeText(msg);
+        alert("Đã sao chép thông tin chuyến đi!\n\nBấm OK để mở Zalo, sau đó chỉ cần DÁN (Paste) và gửi cho tài xế.");
+      } catch (err) {
+        alert("Bấm OK để mở Zalo và nhắn thông tin chuyến đi cho tài xế nhé!");
+      }
+
+      window.open(`https://zalo.me/${PHONE_NUMBER}`, "_blank");
+    });
+
+    // Dữ liệu Đánh giá khách hàng
+    const REVIEWS = [
+      {
+        text: "Xe điện chạy rất êm và sạch sẽ, không bị mùi xăng nên mẹ mình đi khám bệnh ở Sài Gòn không bị say xe. Giá báo trước rõ ràng.",
+        name: "Chị Minh Anh",
+        route: "Tân Phú → Bệnh viện Chợ Rẫy",
+        avatar: "M"
+      },
+      {
+        text: "Đặt xe lúc 4h sáng đi sân bay Tân Sơn Nhất, tài xế có mặt trước 10 phút, chạy cẩn thận và hỗ trợ hành lý rất nhiệt tình.",
+        name: "Anh Quốc Huy",
+        route: "Phương Lâm, Tân Phú → Sân bay TSN",
+        avatar: "H"
+      },
+      {
+        text: "Gia đình mình thuê xe đi Suối Mơ và Nam Cát Tiên trong ngày, giá hợp lý, tài xế người địa phương nên rành đường và vui vẻ.",
+        name: "Chị Thu Trang",
+        route: "Tham quan Tân Phú",
+        avatar: "T"
+      },
+      {
+        text: "Nhắn Zalo phản hồi rất nhanh, báo giá trọn gói không phát sinh thêm đồng nào. Lần sau về Tân Phú chắc chắn sẽ gọi lại.",
+        name: "Anh Hoàng Nam",
+        route: "Biên Hòa → Thị trấn Tân Phú",
+        avatar: "N"
+      }
+    ];
+
+    let currentReview = 0;
+    function renderReview() {
+      const r = REVIEWS[currentReview];
+      document.getElementById("reviewCounter").textContent = `${currentReview + 1} / ${REVIEWS.length}`;
+      document.getElementById("reviewText").textContent = `"${r.text}"`;
+      document.getElementById("reviewName").textContent = r.name;
+      document.getElementById("reviewRoute").textContent = r.route;
+      document.getElementById("reviewAvatar").textContent = r.avatar;
+    }
+
+    function nextReview() {
+      currentReview = (currentReview + 1) % REVIEWS.length;
+      renderReview();
+    }
+
+    function prevReview() {
+      currentReview = (currentReview - 1 + REVIEWS.length) % REVIEWS.length;
+      renderReview();
+    }
+
+    // Dữ liệu Hỏi đáp (FAQ)
+    const FAQS = [
+      {
+        q: "Taxi điện Tân Phú gọi số nào?",
+        a: "Bạn gọi trực tiếp 0908.814.067 hoặc nhắn Zalo cùng số này để đặt xe. Tài xế sẽ xác nhận điểm đón và báo giá trọn gói ngay lập tức."
+      },
+      {
+        q: "Xe có chạy ban đêm hoặc sáng sớm không?",
+        a: "Có. Dịch vụ phục vụ 24/24 kể cả ban đêm, sáng sớm đi khám bệnh tại TP.HCM hoặc đón tiễn sân bay. Với chuyến đi đêm khuya, bạn nên nhắn trước để giữ xe đúng giờ."
+      },
+      {
+        q: "Giá taxi từ Tân Phú đi Sài Gòn, Biên Hòa bao nhiêu?",
+        a: "Giá tham khảo xe 4 chỗ từ Tân Phú đi Biên Hòa khoảng 1.100.000đ và đi TP.HCM / Sân bay Tân Sơn Nhất khoảng 1.300.000đ. Giá chính xác tùy điểm đón cụ thể tại các xã."
+      },
+      {
+        q: "Đi 2 chiều (khứ hồi) có được giảm giá không?",
+        a: "Có. Khách đi khám bệnh hoặc công tác 2 chiều trong ngày được giảm giá sâu chiều về (chỉ từ 1.550.000đ đi Biên Hòa 2 chiều và 1.850.000đ đi Sài Gòn 2 chiều)."
+      },
+      {
+        q: "Có nhận chở hàng hóa hoặc giấy tờ hỏa tốc không?",
+        a: "Có nhận gửi hàng hóa gọn nhẹ, hồ sơ giấy tờ quan trọng hỏa tốc trong ngày từ Tân Phú đi Biên Hòa, Sài Gòn, Bảo Lộc và ngược lại."
+      }
+    ];
+
+    function showFaq(idx, btn) {
+      document.querySelectorAll(".faq-q").forEach(el => el.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("faqTitle").textContent = FAQS[idx].q;
+      document.getElementById("faqBody").textContent = FAQS[idx].a;
+    }
+
+    // Mini Helper Drawer
+    function toggleHelper() {
+      document.getElementById("helperDrawer").classList.toggle("open");
+    }
+
+    function askHelper(topic) {
+      const reply = document.getElementById("helperReply");
+      if (topic === "saigon") {
+        reply.innerHTML = "<strong>Tân Phú ⇄ Sài Gòn / Sân bay TSN:</strong><br>• 1 chiều: ~1.300.000đ<br>• 2 chiều trong ngày: ~1.850.000đ<br>Nhắn Zalo điểm đón cụ thể để nhận giá tốt nhất nhé!";
+      } else if (topic === "bienhoa") {
+        reply.innerHTML = "<strong>Tân Phú ⇄ TP. Biên Hòa:</strong><br>• 1 chiều: ~1.100.000đ<br>• 2 chiều đi khám bệnh: ~1.550.000đ";
+      } else if (topic === "baoloc") {
+        reply.innerHTML = "<strong>Tân Phú ⇄ TP. Bảo Lộc:</strong><br>• 1 chiều: ~750.000đ<br>• 2 chiều trong ngày: ~1.100.000đ";
+      } else if (topic === "2chieu") {
+        reply.innerHTML = "Đi 2 chiều trong ngày được <strong>giảm 40%–50% chiều về</strong> và tài xế chờ đón tận cổng bệnh viện/sân bay.";
+      }
+    }
+  </script>
+</body>
+</html>
